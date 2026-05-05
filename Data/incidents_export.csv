@@ -1,0 +1,201 @@
+id,title,category,status,assigned_crew,response_mins,timestamp
+1,Structure fire - residential,Fire,Resolved,Alpha-3,8,2024-03-01 14:22
+2,Vehicle accident - highway,Rescue,Resolved,Bravo-1,12,2024-03-02 09:11
+3,Medical assist,Medical,Resolved,Alpha-3,6,2024-03-02 11:45
+4,Structure fire - commercial,Fire,Active,,,2024-03-03 08:00
+5,Hazmat spill,Hazmat,Resolved,Charlie-2,24,2024-03-03 15:30
+6,medical assist,medical,resolved,alpha-3,6,03/04/2024 08:22
+7,Vehicle Accident,Rescue,RESOLVED,Bravo-1,999,2024-03-05
+8,Structure fire - residential,Fire,Resolved,Alpha 3,7,2024-03-06 10:15
+9,Gas leak - residential,Hazmat,Resolved,Delta-4,18,2024-03-06 13:40
+10,Medical assist - chest pain,Medical,Resolved,Echo-5,9,2024-03-07 07:55
+11,Vehicle accident - intersection,Rescue,Resolved,Bravo-1,14,2024-03-07 16:30
+12,Structure fire - warehouse,Fire,Resolved,Alpha-3,22,2024-03-08 02:10
+13,Hazmat spill - industrial,Hazmat,Resolved,Charlie-2,31,2024-03-08 11:00
+14,Medical assist - fall,Medical,Resolved,Delta-4,7,2024-03-09 09:45
+15,Brush fire,Fire,Resolved,Echo-5,19,2024-03-09 14:15
+16,Vehicle accident - rollover,Rescue,Resolved,Alpha-3,11,2024-03-10 08:00
+17,Medical assist - cardiac,Medical,Resolved,Bravo-1,8,2024-03-10 19:22
+18,Gas leak - commercial,Hazmat,Resolved,Charlie-2,20,2024-03-11 10:30
+19,Structure fire - residential,Fire,Resolved,Delta-4,9,2024-03-11 23:55
+20,Vehicle accident - highway,Rescue,Resolved,Echo-5,16,2024-03-12 07:40
+21,MEDICAL ASSIST,MEDICAL,RESOLVED,ALPHA-3,5,2024-03-12 12:10
+22,Hazmat spill - fuel,Hazmat,Resolved,Bravo-1,28,2024-03-13 15:00
+23,Structure fire - commercial,Fire,Resolved,Charlie-2,17,2024-03-13 20:45
+24,Vehicle accident - pedestrian,Rescue,Resolved,Delta-4,10,2024-03-14 08:30
+25,Medical assist - breathing difficulty,Medical,Resolved,Echo-5,7,2024-03-14 13:55
+26,Brush fire - grassland,Fire,Resolved,Alpha-3,25,2024-03-15 11:20
+27,Hazmat - chemical spill,Hazmat,Resolved,Bravo-1,35,2024-03-15 16:40
+28,vehicle accident - highway,Rescue,resolved,Charlie-2,13,03/16/2024 09:15
+29,Medical assist - unconscious,Medical,Resolved,Delta-4,6,2024-03-16 14:00
+30,Structure fire - residential,Fire,Resolved,Echo-5,11,2024-03-17 03:30
+31,Gas leak - residential,Hazmat,Resolved,Alpha-3,16,2024-03-17 09:00
+32,Vehicle accident - multi-vehicle,Rescue,Resolved,Bravo-1,999,2024-03-18
+33,Medical assist - stroke,Medical,Resolved,Charlie-2,9,2024-03-18 11:45
+34,Structure fire - apartment,Fire,Resolved,Delta-4,14,2024-03-18 22:10
+35,Hazmat spill - roadway,Hazmat,Resolved,Echo-5,26,2024-03-19 08:55
+36,Medical assist,Medical,Resolved,Alpha-3,5,2024-03-19 15:30
+37,Vehicle accident - bicycle,Rescue,Resolved,Bravo-1,8,2024-03-20 10:20
+38,Structure fire - residential,Fire,Active,,,2024-03-20 14:00
+39,Gas leak - industrial,Hazmat,Resolved,Charlie-2,40,2024-03-21 09:10
+40,Medical assist - allergic reaction,Medical,Resolved,Delta-4,7,2024-03-21 13:25
+41,Brush fire - woodland,Fire,Resolved,Echo-5,30,2024-03-22 12:00
+42,Vehicle accident - highway,Rescue,Resolved,Alpha-3,15,2024-03-22 17:45
+43,Medical assist - fall,Medical,Resolved,Bravo-1,6,2024-03-23 08:10
+44,Hazmat - gas leak,Hazmat,Resolved,Charlie-2,22,2024-03-23 11:30
+45,Structure Fire - Commercial,Fire,Resolved,Delta 4,18,2024-03-24 09:00
+46,Vehicle accident - intersection,Rescue,Resolved,Echo-5,12,2024-03-24 16:20
+47,medical assist - cardiac,medical,resolved,alpha-3,8,03/25/2024 07:30
+48,Gas leak - residential,Hazmat,Resolved,Bravo-1,14,2024-03-25 13:45
+49,Structure fire - residential,Fire,Resolved,Charlie-2,10,2024-03-26 01:15
+50,Medical assist - chest pain,Medical,Resolved,Delta-4,9,2024-03-26 10:00
+51,Vehicle accident - rollover,Rescue,Resolved,Echo-5,18,2024-03-27 08:35
+52,Hazmat spill - chemical,Hazmat,Resolved,Alpha-3,33,2024-03-27 14:00
+53,Brush fire,Fire,Resolved,Bravo-1,21,2024-03-28 11:10
+54,Medical assist - breathing,Medical,Resolved,Charlie-2,7,2024-03-28 16:55
+55,Vehicle accident - highway,Rescue,Resolved,Delta-4,13,2024-03-29 09:20
+56,Structure fire - warehouse,Fire,Resolved,Echo-5,20,2024-03-29 21:40
+57,Gas leak - commercial,Hazmat,Resolved,Alpha-3,17,2024-03-30 10:30
+58,Medical assist,Medical,Active,,,2024-03-30 14:00
+59,Vehicle accident - pedestrian,Rescue,Resolved,Bravo-1,11,2024-03-31 08:45
+60,Structure fire - residential,Fire,Resolved,Charlie-2,9,2024-03-31 20:15
+61,Hazmat spill - fuel,Hazmat,Resolved,Delta-4,27,2024-04-01 09:00
+62,Medical assist - fall,Medical,Resolved,Echo-5,6,2024-04-01 12:30
+63,Vehicle accident - multi-vehicle,Rescue,Resolved,Alpha-3,16,2024-04-02 07:55
+64,Brush fire - grassland,Fire,Resolved,Bravo-1,24,2024-04-02 13:10
+65,Gas leak - residential,Hazmat,Resolved,Charlie-2,15,2024-04-03 09:40
+66,VEHICLE ACCIDENT - HIGHWAY,RESCUE,RESOLVED,DELTA-4,14,2024-04-03 15:00
+67,Medical assist - stroke,Medical,Resolved,Echo-5,8,2024-04-04 10:25
+68,Structure fire - commercial,Fire,Resolved,Alpha-3,16,2024-04-04 19:30
+69,Hazmat - industrial spill,Hazmat,Resolved,Bravo-1,38,2024-04-05 08:00
+70,Medical assist - unconscious,Medical,Resolved,Charlie-2,7,2024-04-05 14:20
+71,Vehicle accident - bicycle,Rescue,Resolved,Delta-4,9,2024-04-06 11:00
+72,Structure fire - apartment,Fire,Resolved,Echo-5,13,2024-04-06 23:10
+73,Gas leak - residential,Hazmat,Resolved,Alpha-3,16,2024-04-07 09:15
+74,Medical assist - cardiac,Medical,Resolved,Bravo-1,8,2024-04-07 17:40
+75,Brush fire,Fire,Resolved,Charlie-2,22,2024-04-08 12:30
+76,vehicle accident - intersection,Rescue,resolved,Delta 4,11,04/08/2024 08:00
+77,Hazmat spill - roadway,Hazmat,Resolved,Echo-5,29,2024-04-09 10:45
+78,Medical assist - breathing difficulty,Medical,Resolved,Alpha-3,6,2024-04-09 15:00
+79,Structure fire - residential,Fire,Resolved,Bravo-1,10,2024-04-10 02:20
+80,Vehicle accident - highway,Rescue,Resolved,Charlie-2,14,2024-04-10 09:30
+81,Gas leak - industrial,Hazmat,Resolved,Delta-4,36,2024-04-11 11:00
+82,Medical assist - fall,Medical,Resolved,Echo-5,5,2024-04-11 14:50
+83,Structure fire - commercial,Fire,Active,,,2024-04-12 08:00
+84,Vehicle accident - rollover,Rescue,Resolved,Alpha-3,17,2024-04-12 16:25
+85,Hazmat spill - chemical,Hazmat,Resolved,Bravo-1,32,2024-04-13 09:10
+86,Medical assist,Medical,Resolved,Charlie-2,7,2024-04-13 13:40
+87,Brush fire - woodland,Fire,Resolved,Delta-4,28,2024-04-14 11:55
+88,Vehicle accident - pedestrian,Rescue,Resolved,Echo-5,10,2024-04-14 17:30
+89,Gas leak - residential,Hazmat,Resolved,Alpha-3,14,2024-04-15 08:45
+90,Medical assist - chest pain,Medical,Resolved,Bravo-1,9,2024-04-15 12:10
+91,Structure fire - residential,Fire,Resolved,Charlie-2,8,2024-04-16 00:30
+92,Vehicle accident - multi-vehicle,Rescue,Resolved,Delta-4,999,2024-04-16
+93,Hazmat - gas leak,Hazmat,Resolved,Echo-5,21,2024-04-17 10:20
+94,Medical assist - allergic reaction,Medical,Resolved,Alpha-3,6,2024-04-17 15:35
+95,Structure fire - warehouse,Fire,Resolved,Bravo-1,19,2024-04-18 09:00
+96,Vehicle accident - highway,Rescue,Resolved,Charlie-2,13,2024-04-18 14:45
+97,Gas leak - commercial,Hazmat,Resolved,Delta-4,18,2024-04-19 10:00
+98,MEDICAL ASSIST - FALL,MEDICAL,RESOLVED,ECHO-5,6,2024-04-19 16:20
+99,Brush fire,Fire,Resolved,Alpha-3,23,2024-04-20 12:40
+100,Vehicle accident - bicycle,Rescue,Resolved,Bravo-1,8,2024-04-20 17:00
+101,Medical assist - stroke,Medical,Resolved,Charlie-2,9,2024-04-21 09:15
+102,Structure fire - apartment,Fire,Resolved,Delta-4,12,2024-04-21 22:50
+103,Hazmat spill - fuel,Hazmat,Resolved,Echo-5,26,2024-04-22 08:30
+104,Medical assist - cardiac,Medical,Resolved,Alpha-3,8,2024-04-22 13:00
+105,Vehicle accident - intersection,Rescue,Resolved,Bravo-1,11,2024-04-23 10:25
+106,Gas leak - residential,Hazmat,Resolved,Charlie-2,15,2024-04-23 16:40
+107,Structure fire - residential,Fire,Resolved,Delta-4,9,2024-04-24 03:10
+108,Medical assist - breathing,Medical,Resolved,Echo-5,7,2024-04-24 11:30
+109,vehicle accident - highway,Rescue,Resolved,Alpha 3,12,2024-04-25 08:00
+110,Hazmat spill - industrial,Hazmat,Resolved,Bravo-1,34,2024-04-25 14:15
+111,Brush fire - grassland,Fire,Resolved,Charlie-2,25,2024-04-26 11:00
+112,Medical assist - unconscious,Medical,Resolved,Delta-4,6,2024-04-26 16:55
+113,Structure fire - commercial,Fire,Resolved,Echo-5,15,2024-04-27 09:20
+114,Vehicle accident - rollover,Rescue,Resolved,Alpha-3,16,2024-04-27 18:40
+115,Gas leak - industrial,Hazmat,Resolved,Bravo-1,37,2024-04-28 10:10
+116,Medical assist - fall,Medical,Resolved,Charlie-2,5,2024-04-28 14:30
+117,Structure fire - residential,Fire,Active,,,2024-04-29 08:00
+118,Vehicle accident - pedestrian,Rescue,Resolved,Delta-4,10,2024-04-29 15:20
+119,Hazmat - chemical spill,Hazmat,Resolved,Echo-5,30,2024-04-30 09:00
+120,Medical assist - chest pain,Medical,Resolved,Alpha-3,8,2024-04-30 12:45
+121,Brush fire,Fire,Resolved,Bravo-1,20,2024-05-01 11:30
+122,vehicle accident - multi-vehicle,rescue,resolved,charlie-2,15,05/01/2024 08:30
+123,Gas leak - residential,Hazmat,Resolved,Delta-4,13,2024-05-02 09:45
+124,Medical assist - cardiac,Medical,Resolved,Echo-5,9,2024-05-02 17:00
+125,Structure fire - warehouse,Fire,Resolved,Alpha-3,21,2024-05-03 02:40
+126,Vehicle accident - highway,Rescue,Resolved,Bravo-1,14,2024-05-03 10:15
+127,Hazmat spill - roadway,Hazmat,Resolved,Charlie-2,28,2024-05-04 09:30
+128,Medical assist - stroke,Medical,Resolved,Delta-4,8,2024-05-04 14:10
+129,Structure fire - commercial,Fire,Resolved,Echo-5,17,2024-05-05 20:25
+130,Vehicle accident - bicycle,Rescue,Resolved,Alpha-3,7,2024-05-06 08:55
+131,Gas leak - commercial,Hazmat,Resolved,Bravo-1,16,2024-05-06 13:00
+132,Medical assist - breathing difficulty,Medical,Resolved,Charlie-2,6,2024-05-07 10:30
+133,Brush fire - woodland,Fire,Resolved,Delta-4,27,2024-05-07 15:45
+134,VEHICLE ACCIDENT - ROLLOVER,RESCUE,RESOLVED,ECHO-5,18,2024-05-08 09:00
+135,Structure fire - apartment,Fire,Resolved,Alpha-3,11,2024-05-08 23:20
+136,Hazmat spill - fuel,Hazmat,Resolved,Bravo-1,31,2024-05-09 10:00
+137,Medical assist - fall,Medical,Resolved,Charlie-2,6,2024-05-09 15:30
+138,Vehicle accident - intersection,Rescue,Resolved,Delta-4,12,2024-05-10 08:40
+139,Gas leak - residential,Hazmat,Resolved,Echo-5,14,2024-05-10 13:00
+140,Structure fire - residential,Fire,Resolved,Alpha-3,8,2024-05-11 01:50
+141,Medical assist,Medical,Resolved,Bravo-1,7,2024-05-11 10:20
+142,Vehicle accident - highway,Rescue,Resolved,Charlie-2,13,2024-05-12 09:00
+143,Hazmat - gas leak,Hazmat,Resolved,Delta-4,20,2024-05-12 14:40
+144,Brush fire,Fire,Resolved,Echo-5,22,2024-05-13 11:15
+145,Medical assist - cardiac,Medical,Resolved,Alpha-3,9,2024-05-13 16:30
+146,Structure fire - commercial,Fire,Active,,,2024-05-14 08:00
+147,vehicle accident - pedestrian,Rescue,resolved,Bravo 1,10,05/14/2024 10:00
+148,Gas leak - industrial,Hazmat,Resolved,Charlie-2,39,2024-05-15 09:20
+149,Medical assist - unconscious,Medical,Resolved,Delta-4,7,2024-05-15 14:55
+150,Vehicle accident - multi-vehicle,Rescue,Resolved,Echo-5,999,2024-05-16
+151,Structure fire - residential,Fire,Resolved,Alpha-3,10,2024-05-16 22:35
+152,Hazmat spill - chemical,Hazmat,Resolved,Bravo-1,33,2024-05-17 10:00
+153,Medical assist - fall,Medical,Resolved,Charlie-2,5,2024-05-17 15:10
+154,Brush fire - grassland,Fire,Resolved,Delta-4,24,2024-05-18 12:00
+155,Vehicle accident - rollover,Rescue,Resolved,Echo-5,17,2024-05-18 17:30
+156,Gas leak - residential,Hazmat,Resolved,Alpha-3,15,2024-05-19 09:45
+157,Medical assist - breathing,Medical,Resolved,Bravo-1,7,2024-05-19 14:00
+158,Structure fire - warehouse,Fire,Resolved,Charlie-2,20,2024-05-20 03:15
+159,Vehicle accident - highway,Rescue,Resolved,Delta-4,14,2024-05-20 10:30
+160,Hazmat spill - industrial,Hazmat,Resolved,Echo-5,36,2024-05-21 09:00
+161,Medical assist - chest pain,Medical,Resolved,Alpha-3,8,2024-05-21 13:25
+162,STRUCTURE FIRE - RESIDENTIAL,FIRE,RESOLVED,BRAVO-1,9,2024-05-22 01:00
+163,Vehicle accident - bicycle,Rescue,Resolved,Charlie-2,8,2024-05-22 11:40
+164,Gas leak - commercial,Hazmat,Resolved,Delta-4,17,2024-05-23 10:15
+165,Medical assist - stroke,Medical,Resolved,Echo-5,9,2024-05-23 16:50
+166,Brush fire - woodland,Fire,Resolved,Alpha-3,26,2024-05-24 13:00
+167,Vehicle accident - intersection,Rescue,Resolved,Bravo-1,11,2024-05-24 18:20
+168,Structure fire - apartment,Fire,Resolved,Charlie-2,13,2024-05-25 21:40
+169,Hazmat - chemical spill,Hazmat,Resolved,Delta-4,31,2024-05-26 09:00
+170,Medical assist - allergic reaction,Medical,Resolved,Echo-5,6,2024-05-26 14:15
+171,Vehicle accident - highway,Rescue,Resolved,Alpha-3,13,2024-05-27 08:30
+172,Gas leak - residential,Hazmat,Resolved,Bravo-1,14,2024-05-27 13:45
+173,Structure fire - residential,Fire,Resolved,Charlie-2,9,2024-05-28 02:00
+174,medical assist - cardiac,medical,resolved,delta-4,8,05/28/2024 09:00
+175,Vehicle accident - rollover,Rescue,Resolved,Echo-5,16,2024-05-29 10:20
+176,Hazmat spill - roadway,Hazmat,Resolved,Alpha-3,27,2024-05-29 15:30
+177,Medical assist - fall,Medical,Resolved,Bravo-1,6,2024-05-30 09:00
+178,Structure fire - commercial,Fire,Resolved,Charlie-2,16,2024-05-30 20:10
+179,Vehicle accident - pedestrian,Rescue,Resolved,Delta-4,10,2024-05-31 08:45
+180,Gas leak - industrial,Hazmat,Resolved,Echo-5,38,2024-05-31 14:00
+181,Medical assist - unconscious,Medical,Resolved,Alpha-3,7,2024-06-01 10:30
+182,Brush fire,Fire,Resolved,Bravo-1,23,2024-06-01 15:00
+183,Vehicle accident - multi-vehicle,Rescue,Resolved,Charlie-2,15,2024-06-02 09:10
+184,Structure fire - residential,Fire,Active,,,2024-06-02 14:00
+185,Hazmat spill - fuel,Hazmat,Resolved,Delta-4,29,2024-06-03 10:45
+186,Medical assist - breathing difficulty,Medical,Resolved,Echo-5,7,2024-06-03 16:20
+187,Vehicle accident - highway,Rescue,Resolved,Alpha-3,14,2024-06-04 08:00
+188,Gas leak - residential,Hazmat,Resolved,Bravo-1,13,2024-06-04 12:30
+189,Structure fire - warehouse,Fire,Resolved,Charlie-2,19,2024-06-05 03:45
+190,Medical assist - chest pain,Medical,Resolved,Delta-4,8,2024-06-05 11:00
+191,Brush fire - grassland,Fire,Resolved,Echo-5,25,2024-06-06 12:15
+192,vehicle accident - bicycle,Rescue,resolved,Alpha 3,8,06/06/2024 09:00
+193,Hazmat - gas leak,Hazmat,Resolved,Bravo-1,21,2024-06-07 10:00
+194,Medical assist - stroke,Medical,Resolved,Charlie-2,9,2024-06-07 15:40
+195,Structure fire - apartment,Fire,Resolved,Delta-4,12,2024-06-08 22:00
+196,Vehicle accident - intersection,Rescue,Resolved,Echo-5,11,2024-06-09 09:30
+197,Gas leak - commercial,Hazmat,Resolved,Alpha-3,16,2024-06-09 14:45
+198,Medical assist - fall,Medical,Resolved,Bravo-1,6,2024-06-10 10:00
+199,Structure fire - residential,Fire,Resolved,Charlie-2,10,2024-06-10 23:15
+200,Vehicle accident - highway,Rescue,Active,,,2024-06-11 08:00

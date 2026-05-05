@@ -1,0 +1,6 @@
+@IncidentTracker_HostAddress = http://localhost:5273
+
+GET {{IncidentTracker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
